@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" fill="none">
+  <defs>
+    <linearGradient id="proda-lock-bg" x1="4" y1="4" x2="68" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#070A10" />
+    </linearGradient>
+    <linearGradient id="proda-lock-border" x1="4" y1="4" x2="68" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="proda-lock-p" x1="20" y1="16" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="52%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="proda-lock-stem" x1="20" y1="16" x2="30" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Symbol Tile -->
+  <rect x="6" y="6" width="60" height="60" rx="15" fill="url(#proda-lock-bg)" stroke="url(#proda-lock-border)" stroke-width="1.5" />
+  <path
+    d="M31 18H40.5C48.508 18 54 23.373 54 30.75C54 38.127 48.508 43.5 40.5 43.5H31V35.5H39.75C43.202 35.5 45.5 33.55 45.5 30.75C45.5 27.95 43.202 26 39.75 26H31V18Z"
+    fill="url(#proda-lock-p)"
+  />
+  <rect x="20" y="18" width="8.5" height="36" rx="2.2" fill="url(#proda-lock-stem)" />
+  <rect x="20" y="46.5" width="8.5" height="2" fill="#0B0F17" />
+  <rect x="31" y="46.5" width="6" height="7.5" rx="1.5" fill="#3B82F6" fill-opacity="0.32" />
+  <rect x="31" y="46.5" width="6" height="2" rx="1" fill="#60A5FA" />
+
+  <!-- Wordmark -->
+  <text
+    x="84"
+    y="44"
+    fill="#F8FAFC"
+    font-family="'Space Grotesk', 'Inter', 'Pretendard', system-ui, sans-serif"
+    font-size="31"
+    font-weight="700"
+    letter-spacing="-0.04em"
+  >PRODA</text>
+  <text
+    x="198"
+    y="44"
+    fill="#94A3B8"
+    font-family="'Space Grotesk', 'Inter', 'Pretendard', system-ui, sans-serif"
+    font-size="27"
+    font-weight="500"
+    letter-spacing="-0.02em"
+  >Soft</text>
+  <circle cx="258" cy="40" r="3" fill="#3B82F6" />
+  <text
+    x="85"
+    y="59"
+    fill="#64748B"
+    font-family="'JetBrains Mono', monospace"
+    font-size="9.5"
+    font-weight="500"
+    letter-spacing="0.18em"
+  >SI &amp; ITSM ENGINEERING</text>
+</svg>
